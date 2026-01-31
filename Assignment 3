@@ -1,0 +1,40 @@
+1 Explain different levels of Testing with examples.
+   * Unit testing 
+   * Integration testing
+   * System testing
+   * Acceptance testing 
+Unit Testing
+    *  The testing of individual Components or units of Code to ensure they function correctly in isolation.
+    * To catch bugs early at the smallest level before components are integrated with the rest of the system.
+Integration testing 
+    * The process of testing how different modules or components work together after they have been unit test. 
+    * To  verify that date flows correctly between modules and that their interaction is seamless.
+System testing
+    * The testing the entire, fully integrated application as a whole.
+    * To verify that the complete system meets the specifies requirements.
+Acceptance testing
+   * The Final stage of testing to ensure the system meet the business requirements and user need.
+
+2 Explain the difference between Function and Non-Function testing
+ 
+                                    Function 
+ Re-Testing 
+            *Testing performed to ensure that defect raised by the tester is resolved properly.This testing concentrates only on the defect fix.
+Regression Testing 
+           * Re-running Previously executed test to ensure that new changes or bug fixes have not introduced new defects or negatively functionalities.
+Smoke Testing 
+          *A quick and preliminary  test to verify the basic and critical functionalities of a software build, ensuring it's stable enough for further testing.
+Sanity Testing
+          * A Subset of regression testing, performed after minor changes to confirm that the changes have not broken core functionalities.
+
+                                 Non-Function 
+Load Testing 
+            * Assessing the system's breaking point by subjecting it to extreme  loads.
+Stress Testing 
+            * The determining the system's behavior under expected peak load condition.
+Scalability Testing
+            * measuring the System's ability to handle an number oof users or data volume.
+ Usability Testing 
+           * Evaluating the ease of use, learnability, and user-friendliness of the software from an end-user perspective.
+Accessibility Testing 
+       * verifying that software is usable by individuals with disabilities, adhering to accessibility Standards.
